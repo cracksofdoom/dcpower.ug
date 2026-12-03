@@ -145,8 +145,8 @@ export const PRODUCTS: Product[] = [
     ],
 
     images: [
-      'https://99016cb2.delivery.rocketcdn.me/wp-content/uploads/2025/03/Blue-Carbon-36W-3600-Lumen-LED-Solar-Street-Light-King-Light-2.0-1.png',
-      'https://99016cb2.delivery.rocketcdn.me/wp-content/uploads/2025/03/Blue-Carbon-36W-3600-Lumen-LED-Solar-Street-Light-King-Light-2.0.png',
+      '/images/products/Blue Carbon 56W 5,800-Lumen LED Solar Street Light, Solar King Light 2.0.jpg',
+      '/images/products/Blue Carbon 56W 5,800-Lumen LED Solar Street Light, Solar King Light 2.0-1.jpg',
     ],
   },
   {
@@ -244,8 +244,8 @@ export const PRODUCTS: Product[] = [
       },
     ],
     images: [
-      'https://99016cb2.delivery.rocketcdn.me/wp-content/uploads/2025/03/Blue-Carbon-WaWa-Light-6.0-Solar-Flood-Light-BCT-WW6.0.png',
-      'https://99016cb2.delivery.rocketcdn.me/wp-content/uploads/2026/07/DC Power UG-Energy-900Wp-2.5kWh-1.5kVA-Complete-Hybrid-Solar-Power-System.png',
+      '/images/products/blue-carbon-wawa-light-6-0-solar-flood-light-bct-ww6-0-2.webp',
+      '/images/products/blue-carbon-wawa-light-6-0-solar-flood-light-bct-ww6-0.webp',
     ],
   },
   {
@@ -994,11 +994,7 @@ export const PRODUCTS: Product[] = [
 
     paymentOptions: [],
 
-    images: [
-      'https://ug.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/15/2447952/1.jpg?1310',
-      'https://ug.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/15/2447952/2.jpg?1310',
-      'https://ug.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/15/2447952/3.jpg?1310',
-    ],
+    images: ['/images/products/1.jpg', '/images/products/2-aefc02.jpg', '/images/products/3.jpg'],
   },
   {
     id: 'all-top-3000w-integrated-solar-street-light-20-led',
@@ -1075,11 +1071,11 @@ export const PRODUCTS: Product[] = [
     support: 'Warranty support available at Nakasero - Market Street, Kampala, Uganda',
     paymentOptions: [],
     images: [
-      'https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/72/4041062/1.jpg?0549',
-      'https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/72/4041062/2.jpg?0549',
-      'https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/72/4041062/3.jpg?0549',
-      'https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/72/4041062/4.jpg?0549',
-      'https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/72/4041062/5.jpg?0549',
+      '/images/products/1-425715.jpg',
+      '/images/products/2.jpg',
+      '/images/products/3-b8af23.jpg',
+      '/images/products/4.jpg',
+      '/images/products/5.jpg',
     ],
   },
   {
@@ -1158,12 +1154,12 @@ export const PRODUCTS: Product[] = [
     support: 'Lighting and circuitry design support available',
     paymentOptions: [],
     images: [
-      'https://www.bctvnergy.com/uploads/29346/blue-carbon-superbright-floodfe10c.jpg',
-      'https://www.bctvnergy.com/uploads/29346/blue-carbon-superbright-flood20250326092749b64f1.jpg',
-      'https://www.bctvnergy.com/uploads/29346/blue-carbon-superbright-flood202503260927516b32c.jpg',
-      'https://www.bctvnergy.com/uploads/29346/blue-carbon-superbright-flood202503260927506808a.jpg',
-      'https://www.bctvnergy.com/uploads/29346/blue-carbon-superbright-flood202503260927510f24e.jpg',
-      'https://www.bctvnergy.com/uploads/29346/blue-carbon-superbright-flood2025032609275121736.jpg',
+      '/images/products/blue-carbon-superbright-floodfe10c.webp',
+      '/images/products/blue-carbon-superbright-flood20250326092749b64f1.webp',
+      '/images/products/blue-carbon-superbright-flood202503260927516b32c.webp',
+      '/images/products/blue-carbon-superbright-flood202503260927506808a.webp',
+      '/images/products/blue-carbon-superbright-flood202503260927510f24e.webp',
+      '/images/products/blue-carbon-superbright-flood2025032609275121736.webp',
     ],
   },
   {
@@ -1238,12 +1234,12 @@ export const PRODUCTS: Product[] = [
     support: 'Supplier support available',
     paymentOptions: [],
     images: [
-      'https://s.alicdn.com/@sc04/kf/H0d854c018614486786a5fd551bea923fT.jpg?avif=close&webp=close',
-      'https://s.alicdn.com/@sc04/kf/Hc9bc58fb3c224058b46c76d56f332623V.jpg?avif=close&webp=close',
-      'https://s.alicdn.com/@sc04/kf/Hc35a3f2769324318814f78ca77cb490aS.jpg?avif=close&webp=close',
-      'https://s.alicdn.com/@sc04/kf/H40cda0d7e56e4db6be06d051def9ba324.jpg?avif=close&webp=close',
-      'https://s.alicdn.com/@sc04/kf/Hf9d5338c0ca04d5296b972a501aba372j.jpg?avif=close&webp=close',
-      'https://s.alicdn.com/@sc04/kf/H041ff527010543b7aec05750e13f7c1fd.jpg?avif=close&webp=close',
+      '/images/products/h0d854c018614486786a5fd551bea923ft.jpg',
+      '/images/products/hc9bc58fb3c224058b46c76d56f332623v.jpg',
+      '/images/products/hc35a3f2769324318814f78ca77cb490as.jpg',
+      '/images/products/h40cda0d7e56e4db6be06d051def9ba324.jpg',
+      '/images/products/hf9d5338c0ca04d5296b972a501aba372j.jpg',
+      '/images/products/h041ff527010543b7aec05750e13f7c1fd.jpg',
     ],
   },
   {
@@ -1329,7 +1325,7 @@ export const PRODUCTS: Product[] = [
     support: 'After-sales service available',
     paymentOptions: [],
     images: [
-      'https://image.made-in-china.com/155f0j00qlAuVzbBkwcW/Blue-Carbon-Solar-Flood-Light-100W-200W-300W-LED-Lamp-with-Remote-Control.webp',
+      '/images/products/blue-carbon-solar-flood-light-100w-200w-300w-led-lamp-with-remote-control.webp',
     ],
   },
   {
@@ -3764,7 +3760,7 @@ export const PRODUCTS: Product[] = [
       ],
     ],
     images: [
-      'https://image.made-in-china.com/155f0j00dcZfBqbGECka/Blue-Carbon-Mini-Simplify-Light-Outdoor-5m-20W-Solar-Street-Light-System-Low-Price.webp',
+      '/images/products/blue-carbon-mini-simplify-light-outdoor-5m-20w-solar-street-light-system-low-pri.webp',
       'https://www.made-in-china.com/sendInquiry/prod_EwxQkpAdYUhO_oqbJTdMDCGlc.html?plant=en&from=shrom&type=down&page=p_detail',
     ],
     support:
@@ -3794,9 +3790,7 @@ export const PRODUCTS: Product[] = [
       'Blue Carbon Wawa Light 3.0 | Blue Carbon Nigeria. Product information has been structured from the supplied source listing and available source-page evidence. Specifications that were not verifiable have not been fabricated.',
     features: [],
     specs: [['Source title', 'Blue Carbon Wawa Light 3.0 | Blue Carbon Nigeria']],
-    images: [
-      'https://bluecarbonnigeria.com/wp-content/uploads/2025/03/blue-carbon-nigeria-349-x-234-px-4.jpg',
-    ],
+    images: ['/images/products/blue-carbon-nigeria-349-x-234-px-4.webp'],
     support:
       'DC Power UG.shop listing states free delivery and lifetime after-sales support where applicable.',
     installation: [],
@@ -3826,7 +3820,7 @@ export const PRODUCTS: Product[] = [
       ],
     ],
     images: [
-      'https://image.made-in-china.com/155f0j00atzoIBrAOCqT/Blue-Carbon-200W-300W-400W-500W-Professional-IP66-Waterproof-Outdoor-Garden-Floodlight-Solar-LED-Flood-Light.webp',
+      '/images/products/blue-carbon-200w-300w-400w-500w-professional-ip66-waterproof-outdoor-garden-floo.webp',
       'https://www.made-in-china.com/sendInquiry/prod_xFNGEwXAfOWD_oqbJTdMDCGlc.html?plant=en&from=shrom&type=down&page=p_detail',
     ],
     support:
@@ -3863,7 +3857,7 @@ export const PRODUCTS: Product[] = [
       ],
     ],
     images: [
-      'https://image.made-in-china.com/155f0j00atzoIBrAOCqT/Blue-Carbon-200W-300W-400W-500W-Professional-IP66-Waterproof-Outdoor-Garden-Floodlight-Solar-LED-Flood-Light.webp',
+      '/images/products/blue-carbon-200w-300w-400w-500w-professional-ip66-waterproof-outdoor-garden-floo.webp',
       'https://www.made-in-china.com/sendInquiry/prod_xFNGEwXAfOWD_oqbJTdMDCGlc.html?plant=en&from=shrom&type=down&page=p_detail',
     ],
     support:
@@ -3900,7 +3894,7 @@ export const PRODUCTS: Product[] = [
       ],
     ],
     images: [
-      'https://image.made-in-china.com/155f0j00atzoIBrAOCqT/Blue-Carbon-200W-300W-400W-500W-Professional-IP66-Waterproof-Outdoor-Garden-Floodlight-Solar-LED-Flood-Light.webp',
+      '/images/products/blue-carbon-200w-300w-400w-500w-professional-ip66-waterproof-outdoor-garden-floo.webp',
       'https://www.made-in-china.com/sendInquiry/prod_xFNGEwXAfOWD_oqbJTdMDCGlc.html?plant=en&from=shrom&type=down&page=p_detail',
     ],
     support:
@@ -3934,9 +3928,7 @@ export const PRODUCTS: Product[] = [
       ['Model', 'BCT-King'],
       ['Source title', 'Shop BCT-King 2.0B solar street Light'],
     ],
-    images: [
-      'https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/51/9999952/1.jpg?4114',
-    ],
+    images: ['/images/products/1-491a00.jpg'],
     support:
       'DC Power UG.shop listing states free delivery and lifetime after-sales support where applicable.',
     installation: [],
@@ -4009,7 +4001,7 @@ export const PRODUCTS: Product[] = [
       ],
     ],
     images: [
-      'https://image.made-in-china.com/155f0j00pEvkcuiRaFqr/Blue-Carbon-Factory-Solar-Street-Light-50W-Power-LED-Street-Light-Outdoor-Price-for-Sale.webp',
+      '/images/products/blue-carbon-factory-solar-street-light-50w-power-led-street-light-outdoor-price-.webp',
       'https://www.made-in-china.com/sendInquiry/prod_JQhYwxdLumVn_oqbJTdMDCGlc.html?plant=en&from=shrom&type=down&page=p_detail',
     ],
     support:
@@ -4045,8 +4037,8 @@ export const PRODUCTS: Product[] = [
       ],
     ],
     images: [
-      'https://bluecarbon.ng/public/uploads/all/Y4PWqKNouLQvDD2l7dQ4B94Arq9qIN4X0GA2z8GS.webp',
-      'https://bluecarbon.ng/public/uploads/all/5lCFLlptvyPA5mSSydG4QyfZq92j0WguJLSTouC6.webp',
+      '/images/products/y4pwqknoulqvdd2l7dq4b94arq9qin4x0ga2z8gs.webp',
+      '/images/products/5lcfllptvypa5mssydg4qyfzq92j0wgujlstouc6.webp',
     ],
     support:
       'DC Power UG.shop listing states free delivery and lifetime after-sales support where applicable.',
@@ -4082,9 +4074,9 @@ export const PRODUCTS: Product[] = [
       ],
     ],
     images: [
-      'https://www.bctvnergy.com/uploads/29346/25w-e333a.jpg',
-      'https://www.bctvnergy.com/uploads/29346/25w-33477.jpg',
-      'https://www.bctvnergy.com/uploads/29346/25w-7152c.jpg',
+      '/images/products/25w-e333a.webp',
+      '/images/products/25w-33477.webp',
+      '/images/products/25w-7152c.webp',
     ],
     support:
       'DC Power UG.shop listing states free delivery and lifetime after-sales support where applicable.',
@@ -4119,7 +4111,7 @@ export const PRODUCTS: Product[] = [
         '50 Watt LED Street Light at ₹ 3000/piece | LED Street Light in Hapur | ID: 14111746848',
       ],
     ],
-    images: ['https://4.imimg.com/data4/NC/HO/MY-14924728/50-watt-street-light-1000x1000.jpg'],
+    images: ['/images/products/50-watt-street-light-1000x1000.jpg'],
     support:
       'DC Power UG.shop listing states free delivery and lifetime after-sales support where applicable.',
     installation: [],
@@ -4155,8 +4147,8 @@ export const PRODUCTS: Product[] = [
       ],
     ],
     images: [
-      'https://nabellasstores.com/wp-content/uploads/2026/07/1006624606-700x700.jpg',
-      'https://nabellasstores.com/wp-content/uploads/2026/07/1006624606.jpg',
+      '/images/products/1006624606-700x700.webp',
+      '/images/products/1006624606.webp',
       'https://nabellasstores.com/product/alltop-2000w-solar-led-street-light-6v-20w-polycrystalline-panel-lifepo4-15ah-battery-160-lm-w-5-7m-mount-with-1-year-warranty/?gad_source=1&gad_campaignid=23615661560&gclid=CjwKCAjwifjVBhBKEiwAYx4K9MAzKT8KUIcXT7V0CFpZ0jkAhxvWaL6QaGXfPZ99Fz2Y9ewtENlwJxoCdfsQAvD_BwE#',
     ],
     support:
@@ -4189,8 +4181,8 @@ export const PRODUCTS: Product[] = [
       ],
     ],
     images: [
-      'https://i0.wp.com/fairpricemallug.com/wp-content/uploads/2026/07/Alltop-3000w-street-light.webp?fit=1080%2C1080&ssl=1',
-      'https://i0.wp.com/fairpricemallug.com/wp-content/uploads/2026/07/Alltop-3000w-street-light.webp?w=1080&ssl=1',
+      '/images/products/alltop-3000w-street-light.webp',
+      '/images/products/alltop-3000w-street-light-091b69.webp',
       'https://fairpricemallug.com/product/alltop-3000w-solar-led-street-light-all-in-one-outdoor-solar-lamp-with-automatic-dusk-to-dawn-sensor/?gad_source=1&gad_campaignid=22372090222&gclid=CjwKCAjwifjVBhBKEiwAYx4K9OT1Nnknv_078Qm85N7hgnacrx3KhwgR7_7kqF5FeCZzUzeoOYa4vRoCSkEQAvD_BwE#',
     ],
     support:
@@ -4227,8 +4219,8 @@ export const PRODUCTS: Product[] = [
       ],
     ],
     images: [
-      'https://i0.wp.com/fairpricemallug.com/wp-content/uploads/2026/07/Alltop-200w-solar-street-light.webp?fit=1080%2C1080&ssl=1',
-      'https://i0.wp.com/fairpricemallug.com/wp-content/uploads/2026/07/Alltop-200w-solar-street-light.webp?w=1080&ssl=1',
+      '/images/products/alltop-200w-solar-street-light.webp',
+      '/images/products/alltop-200w-solar-street-light-e5b837.webp',
       'https://fairpricemallug.com/product/alltop-200w-solar-led-street-light-outdoor-solar-lamp/?gad_source=1&gad_campaignid=22372090222&gclid=CjwKCAjwifjVBhBKEiwAYx4K9HKfvQuMjc4TfsZ6m0n48I3J9lTCbDxXGHaWerjjjS2FpMU2t0-dRhoCi5oQAvD_BwE#',
     ],
     support:
@@ -4260,8 +4252,8 @@ export const PRODUCTS: Product[] = [
       ],
     ],
     images: [
-      'https://i0.wp.com/fairpricemallug.com/wp-content/uploads/2026/07/Alltop-1000w-solar-street-light.webp?fit=1080%2C1080&ssl=1',
-      'https://i0.wp.com/fairpricemallug.com/wp-content/uploads/2026/07/Alltop-1000w-solar-street-light.webp?w=1080&ssl=1',
+      '/images/products/alltop-1000w-solar-street-light.webp',
+      '/images/products/alltop-1000w-solar-street-light-6c8a30.webp',
       'https://fairpricemallug.com/product/alltop-1000w-solar-led-street-light-outdoor-solar-lamp-with-6v-15w-polycrystalline-panel/?gad_source=1&gad_campaignid=22372090222&gclid=CjwKCAjwifjVBhBKEiwAYx4K9Nby2KSOJNUT0oQmi8pbFoBArPFJ9XYSnX3XWgXGuC1Ylpt5tCHkChoCjcYQAvD_BwE#',
     ],
     support:
@@ -4298,9 +4290,9 @@ export const PRODUCTS: Product[] = [
       ],
     ],
     images: [
-      'https://i0.wp.com/fairpricemallug.com/wp-content/uploads/2026/07/All-top-300w-floodlight1.webp?fit=1080%2C1080&ssl=1',
-      'https://i0.wp.com/fairpricemallug.com/wp-content/uploads/2026/07/All-top-300w-floodlight1.webp?w=1080&ssl=1',
-      'https://i0.wp.com/fairpricemallug.com/wp-content/uploads/2026/07/All-top-300w-floodlight3.webp?fit=1080%2C1080&ssl=1',
+      '/images/products/all-top-300w-floodlight1.webp',
+      '/images/products/all-top-300w-floodlight1-d82de0.webp',
+      '/images/products/all-top-300w-floodlight3.webp',
     ],
     support:
       'DC Power UG.shop listing states free delivery and lifetime after-sales support where applicable.',
