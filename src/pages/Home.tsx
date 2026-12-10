@@ -4,6 +4,7 @@ import ProductCard from '../components/ProductCard';
 import Reveal from '../components/Reveal';
 import { BRANDS, SITE } from '../config';
 import { CATEGORIES, PRODUCTS } from '../data/products';
+// @ts-ignore
 import '../styles/gallery.css';
 import { useSeo } from '../hooks/useSeo';
 import { waLink } from '../lib/whatsapp';
